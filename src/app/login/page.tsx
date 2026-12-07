@@ -14,7 +14,7 @@ export default function LoginPage() {
   const week = today ? Math.min(16, Math.max(1, Math.floor(diffDays(START, today) / 7) + 1)) : 1;
 
   return (
-    <main className="mx-auto flex min-h-dvh max-w-md flex-col px-5 pb-8 pt-8">
+    <main className="mx-auto flex min-h-dvh max-w-md flex-col px-5 pb-[max(2rem,env(safe-area-inset-bottom))] pt-[calc(2rem+env(safe-area-inset-top))]">
       <div className="flex items-center justify-between">
         <span className="m text-lg font-bold tracking-[-0.03em]">
           28<span className="text-accent">.</span>03

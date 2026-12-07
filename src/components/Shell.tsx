@@ -90,7 +90,7 @@ export default function Shell({ children }: { children: React.ReactNode }) {
 
   return (
     <SaveCtx.Provider value={{ state, set }}>
-      <header className="sticky top-0 z-20 border-b border-line bg-bg/90 backdrop-blur">
+      <header className="sticky top-0 z-20 border-b border-line bg-bg/90 pt-[env(safe-area-inset-top)] backdrop-blur">
         <div className="mx-auto flex h-[52px] max-w-3xl items-center justify-between px-4">
           <Link href="/" className="m text-lg font-bold tracking-[-0.03em]">
             28<span className="text-accent">.</span>03
