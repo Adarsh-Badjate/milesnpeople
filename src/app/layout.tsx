@@ -10,6 +10,10 @@ export const metadata: Metadata = {
   description: "112 days to shredded.",
   robots: { index: false, follow: false },
   appleWebApp: { capable: true, title: "28.03", statusBarStyle: "black-translucent" },
+  icons: {
+    icon: [{ url: "/icons/favicon-32.png", sizes: "32x32", type: "image/png" }],
+    apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180" }],
+  },
 };
 
 export const viewport: Viewport = { themeColor: "#0b0b0c" };
